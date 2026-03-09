@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc --noEmit)",
+      "Bash(npm run build)",
+      "Read(//c/Users/User/Users/User/.claude/projects/c--Users-User-Desktop-iodagroup/memory/**)",
+      "Bash(powershell -Command \":*)",
+      "Bash(node -e \":*)"
+    ]
+  }
+}
