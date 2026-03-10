@@ -11,6 +11,7 @@ const glahoSylfaen = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://gconstruction.webuild.ge"),
   title: "G-Construction - სამშენებლო კომპანია",
   description:
     "G-Construction - მშენებლობა, სადაც ხარისხი და გამოცდილება ერთმანეთს ხვდება. შიდა სარემონტო სამუშაოები, ფასადის მოპირკეთება, სრული სამშენებლო მომსახურება.",
@@ -19,6 +20,7 @@ export const metadata: Metadata = {
     description: "მშენებლობა, სადაც ხარისხი და გამოცდილება ერთმანეთს ხვდება.",
     locale: "ka_GE",
     type: "website",
+    images: [{ url: "/assets/images/logo.jpg" }],
   },
 };
 
